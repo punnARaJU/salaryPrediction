@@ -1,2 +1,4 @@
 # salaryPrediction
-SimpleLinearRegression like model will give answer
+SimpleLinearRegression
+Salary prediction experience criteria
+
